@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Testing Page</title>
+</head>
+<body>
+    <h1>Form Testing Page</h1>
+
+    <!-- Login Form -->
+    <form id="loginForm" action="/login" method="POST">
+        <h2>Login Form</h2>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Enter username"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter password"><br><br>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <form id="registerForm" action="/register" method="POST">
+        <h2>Registration Form</h2>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter email"><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="0" max="120"><br><br>
+
+        <label for="gender">Gender:</label>
+        <input type="radio" name="gender" value="male" id="male"><label for="male">Male</label>
+        <input type="radio" name="gender" value="female" id="female"><label for="female">Female</label><br><br>
+
+        <label for="hobbies">Hobbies:</label>
+        <input type="checkbox" name="hobbies" value="reading" id="reading"><label for="reading">Reading</label>
+        <input type="checkbox" name="hobbies" value="sports" id="sports"><label for="sports">Sports</label>
+        <input type="checkbox" name="hobbies" value="gaming" id="gaming"><label for="gaming">Gaming</label><br><br>
+
+        <label for="country">Country:</label>
+        <select name="country" id="country">
+            <option value="us">USA</option>
+            <option value="uk">UK</option>
+            <option value="fr">France</option>
+            <option value="ma">Morocco</option>
+        </select><br><br>
+
+        <label for="bio">Bio:</label><br>
+        <textarea name="bio" id="bio" rows="4" cols="50" placeholder="Tell us about yourself"></textarea><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <hr>
+
+    <!-- Contact Form -->
+    <form id="contactForm" action="/contact" method="GET">
+        <h2>Contact Form</h2>
+        <label for="fullname">Full Name:</label>
+        <input type="text" name="fullname" id="fullname"><br><br>
+
+        <label for="email_contact">Email:</label>
+        <input type="email" name="email_contact" id="email_contact"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea name="message" id="message" rows="6" cols="60"></textarea><br><br>
+
+        <input type="submit" value="Send">
+        <input type="reset" value="Clear">
+    </form>
+
+    <hr>
+
+    <!-- Newsletter Subscription Form -->
+    <form id="newsletterForm" action="/subscribe" method="POST">
+        <h2>Newsletter Subscription</h2>
+        <label for="subscriber_email">Email:</label>
+        <input type="email" name="subscriber_email" id="subscriber_email" placeholder="Enter your email">
+        <input type="checkbox" name="terms" id="terms" value="accepted"><label for="terms">I accept the terms</label><br><br>
+        <input type="submit" value="Subscribe">
+    </form>
+
+    <hr>
+
+    <!-- Search Form -->
+    <form id="searchForm" action="/search" method="GET">
+        <h2>Search</h2>
+        <input type="search" name="query" placeholder="Search...">
+        <input type="submit" value="Search">
+    </form>
+
+</body>
+</html>
